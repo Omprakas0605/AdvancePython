@@ -14,8 +14,8 @@ def check_password(password):
     if str<=2:
         print("Weak Password")
     elif str==3 or str==4:
-        print("Medium Password ")
+        print("Medium Password")
     else:
         print("Strong Password")
-password = input("Enter Password: ")
+password=input("Enter your password: ")
 check_password(password)

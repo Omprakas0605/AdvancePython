@@ -5,7 +5,10 @@ products = {
     "earbuds": 1000,
     "tablet": 15000,
     "camera": 25000,
-    "headphones": 3000
+    "headphones": 3000,
+    "drone": 4000,
+    "keyboard": 1000,
+    "mouse": 500
 }
 cart={}
 def view_products():
@@ -16,7 +19,7 @@ def add_to_cart():
     item=input("Enter product name: ").lower()
     if item in products:
         qty= int(input("Enter quantity: "))
-        cart[item] = (products[item], qty)
+        cart[item]=(products[item], qty)
         print(item, "added to cart")
     else:
         print("Product not available")
@@ -30,10 +33,10 @@ def remove_item():
 def generate_receipt(total):
     print("\nRECEIPT")
     for item, data in cart.items():
-        price = data[0]
-        qty = data[1]
+        price=data[0]
+        qty=data[1]
         subtotal = price * qty
-        print(item, "| Qty:", qty, "| Rs", subtotal)
+        print(item, "Qty:", qty, "Rs", subtotal)
     print("Total Amount = Rs", total)
     print("Thank You for Shopping!")
 def checkout():
@@ -50,16 +53,16 @@ while True:
     print("3.Remove Item")
     print("4.Checkout")
     print("5.Exit")
-    choice = input("Enter choice: ")
-    if choice == "1":
+    choice=input("Enter choice: ")
+    if choice=="1":
         view_products()
-    elif choice == "2":
+    elif choice=="2":
         add_to_cart()
-    elif choice == "3":
+    elif choice=="3":
         remove_item()
-    elif choice == "4":
+    elif choice=="4":
         checkout()
-    elif choice == "5":
+    elif choice=="5":
         print("Goodbye!")
         break
     else:

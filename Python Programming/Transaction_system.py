@@ -25,7 +25,6 @@ def view_transactions(transactions):
             print(transaction)
     else:
         print("No transactions yet.")
-
 balance=0
 transactions=[]
 while True:
